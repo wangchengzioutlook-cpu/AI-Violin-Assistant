@@ -3,3 +3,8 @@
 *.m4a
 __pycache__/
 *.pyc
+*.mp4
+*.mov
+*.aac
+*.flac
+*.ogg
