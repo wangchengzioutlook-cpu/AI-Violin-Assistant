@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Violin intonation tester. Synthetic ground truth, 4 dimensions + 5 metrics.
 Metrics: correct / wrong / missed / cannot-judge / false-confidence rates."""
-import math, numpy as np, sys
-sys.path.insert(0, '/home/hatch/workspace/goals/ai-violin-assistant/hidden_files')
+import math, numpy as np, sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'src'))
 from violin_report import pitch, note
 
 SR=22050

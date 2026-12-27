@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Baseline: double-stop single-source check + slide stability check.
 Independent test set, original algorithm as control."""
-import math, numpy as np, sys
-sys.path.insert(0,'/home/hatch/workspace/goals/ai-violin-assistant/hidden_files')
+import math, numpy as np, sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'src'))
 from violin_report import pitch, note, A4_REF
 SR=22050
 def freq(m,c=0): return A4_REF*2**((m-69)/12)*2**(c/1200)
